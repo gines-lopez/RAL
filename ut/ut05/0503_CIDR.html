@@ -1608,6 +1608,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#actividades-sesion-de-2-horas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Actividades (sesión de 2 horas)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1864,6 +1875,78 @@
 <h2 id="actividad">Actividad<a class="headerlink" href="#actividad" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>AC505</strong>. (RA1 // CE1a // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). Para prefijos <code>/24</code>, <code>/16</code> y <code>/8</code>: total de direcciones, hosts utilizables, ejemplo de red y de broadcast. Ventajas de CIDR frente a clases fijas (3–5 líneas).</li>
+</ul>
+<h2 id="actividades-sesion-de-2-horas">Actividades (sesión de 2 horas)<a class="headerlink" href="#actividades-sesion-de-2-horas" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p><strong>AC506</strong>. (RA4 // CE4g, CE4h // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). Para <code>192.168.10.45/24</code> indica: red, broadcast, nº de hosts y rango de IPs válidas. Repite el cálculo con <strong>otras dos</strong> direcciones <code>/24</code> distintas. Explica los pasos.</p>
+</li>
+<li>
+<p><strong>AC507</strong>. (RA4 // CE4g, CE4h // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). Clasifica cada dirección (todas con máscara <code>/24</code>) como <strong>dirección de red</strong>, <strong>broadcast</strong>, <strong>IP válida para un host</strong> o <strong>no válida</strong>: <code>192.168.5.0</code>, <code>192.168.5.255</code>, <code>192.168.5.1</code>, <code>192.168.5.254</code>, <code>10.0.0.255</code>, <code>172.16.4.0</code>, <code>192.168.5.256</code>. Justifica cada respuesta en una línea. <em>(≈10 min)</em></p>
+</li>
+<li>
+<p><strong>AC508</strong>. (RA4 // CE4g, CE4h // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). Completa una tabla con las máscaras <code>/8</code>, <code>/16</code> y <code>/24</code>. Para cada una indica la máscara en <strong>decimal</strong>, la máscara en <strong>binario</strong> (los 32 bits agrupados por octetos), el nº de <strong>bits de red</strong> y el nº de <strong>bits de host</strong>. Explica por qué <code>255.255.255.0</code> y <code>/24</code> son la misma máscara. <em>(≈15 min)</em></p>
+</li>
+<li>
+<p><strong>AC509</strong>. (RA4 // CE4g, CE4h // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). Para cada dirección calcula red, broadcast, primera IP válida, última IP válida y nº de hosts. Presenta los resultados en una tabla: <code>192.168.0.17/24</code>, <code>10.20.30.40/24</code>, <code>172.16.100.200/24</code>, <code>192.168.50.1/24</code>, <code>192.168.50.255/24</code>. En la última, indica además si podría asignarse a un equipo y por qué. <em>(≈15 min)</em></p>
+</li>
+<li>
+<p><strong>AC510</strong>. (RA4 // CE4g, CE4h // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). El aula usa la red <code>192.168.20.0/24</code> con puerta de enlace <code>192.168.20.1</code>. Revisa la configuración de estos equipos e indica cuáles tienen errores, qué error tiene cada uno y cómo lo corregirías:</p>
+<table>
+<thead>
+<tr>
+<th>Equipo</th>
+<th>IP</th>
+<th>Máscara</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PC1</td>
+<td><code>192.168.20.0</code></td>
+<td><code>255.255.255.0</code></td>
+</tr>
+<tr>
+<td>PC2</td>
+<td><code>192.168.20.25</code></td>
+<td><code>255.255.255.0</code></td>
+</tr>
+<tr>
+<td>PC3</td>
+<td><code>192.168.20.255</code></td>
+<td><code>255.255.255.0</code></td>
+</tr>
+<tr>
+<td>PC4</td>
+<td><code>192.168.21.10</code></td>
+<td><code>255.255.255.0</code></td>
+</tr>
+<tr>
+<td>PC5</td>
+<td><code>192.168.20.30</code></td>
+<td><code>255.255.0.0</code></td>
+</tr>
+<tr>
+<td>PC6</td>
+<td><code>192.168.20.25</code></td>
+<td><code>255.255.255.0</code></td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><strong>AC511</strong>. (RA4 // CE4g, CE4h // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). Indica si cada pareja de equipos (máscara <code>/24</code>) está en la <strong>misma red</strong> y, por tanto, puede comunicarse sin router. Explica el razonamiento comparando las partes de red:
+    <code>192.168.1.10</code> y <code>192.168.1.200</code> · <code>192.168.1.10</code> y <code>192.168.2.10</code> · <code>10.0.5.1</code> y <code>10.0.5.254</code> · <code>172.16.0.1</code> y <code>172.16.1.1</code> · <code>192.168.100.1</code> y <code>192.168.100.255</code>. </p>
+</li>
+<li>
+<p><strong>AC512</strong>. (RA4 // CE4g, CE4h // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). En <strong>Packet Tracer</strong>, monta una red con un switch y 4 PC. Usa la red <code>192.168.X.0/24</code>, donde X es tu número de lista. Asigna a los PC la <strong>primera</strong>, la <strong>segunda</strong>, la <strong>penúltima</strong> y la <strong>última</strong> IP válida y comprueba la conectividad con <code>ping</code>. Después intenta asignar a un PC la dirección de red y la de broadcast y anota qué ocurre. Entrega capturas de la topología, la configuración y los <code>ping</code>.</p>
+</li>
+<li>
+<p><strong>AC513</strong>. (RA4 // CE4g, CE4h // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). Aplica el mismo método a máscaras que no son <code>/24</code>. Para <code>172.16.33.4/16</code> y <code>10.5.6.7/8</code> calcula red, broadcast, nº de hosts ((2^n - 2)) y rango de IPs válidas. Compara los resultados con una red <code>/24</code>: ¿qué cambia y qué se mantiene igual en el método?</p>
+</li>
+<li>
+<p><strong>AC514</strong>. (RA4 // CE4g, CE4h // <strong><abbr title="Actividades de clase.">AC</abbr> 0–1</strong>). Diseña el plan de direccionamiento de un aula con la red <code>192.168.30.0/24</code>. Hay 20 PC de alumnado, 1 PC del profesor, 2 impresoras y 1 router (puerta de enlace). Elabora una tabla <code>Dispositivo | IP | Máscara | Puerta de enlace</code>, justifica el criterio de asignación e indica cuántas IP válidas quedan libres.</p>
+</li>
 </ul>
 <!-- Resultados de Aprendizaje & Criterios de Evaluación -->
 
